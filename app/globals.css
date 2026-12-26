@@ -106,3 +106,8 @@ h1 span{display:block;font-weight:500;color:transparent;-webkit-text-stroke:1.5p
 .facilities,.reviews,.trainers,.blog{grid-template-columns:1fr}
 .banner{padding:32px 24px}.badge.one{left:0}.badge.two{right:0}.feature div{position:static;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width: 560px) {
+  .nav { height: auto; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 12px 4%; }
+  .links { width: 100%; justify-content: space-between; gap: 8px; font-size: 13px; overflow: visible; }
+  section[id] { scroll-margin-top: 90px; }
+}
